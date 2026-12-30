@@ -1,0 +1,10 @@
+{
+	"id": "simple-template",
+	"name": "Simple Template",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.0",
+	"description": "Start every new note from a template: apply one automatically, or pick from your template folder.",
+	"author": "codemaki",
+	"authorUrl": "https://github.com/codemaki",
+	"isDesktopOnly": false
+}

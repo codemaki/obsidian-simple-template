@@ -59,3 +59,7 @@ git push --follow-tags
 ```
 
 태그를 푸시하면 GitHub Actions가 검사와 빌드를 거쳐 릴리즈를 만듭니다.
+
+## 라이선스
+
+[MIT](LICENSE)
